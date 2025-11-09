@@ -1,6 +1,6 @@
 Welcome to the Rumia wiki!
 
-## Project Details
+## [Project Details](https://github.com/Ron-Sungcang/Rumia/wiki/Project-Details)
 A document containing the overall project design. This document includes how this program would work, gameplay design choices, and future implementations for the full release.
 - Game Overview
 - Game Design choices
